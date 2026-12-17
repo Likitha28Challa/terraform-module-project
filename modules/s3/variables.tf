@@ -8,3 +8,7 @@ variable "enable_versioning" {
   type        = bool
   default     = true
 }
+variable "logging_bucket_name" {
+  description = "Destination S3 bucket for access logs"
+  type        = string
+}
