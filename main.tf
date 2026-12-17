@@ -22,13 +22,15 @@ module "ec2" {
 module "s3" {
   source = "./modules/s3"
 
-  bucket_name       = var.bucket_name
-  enable_versioning = var.enable_versioning
+  bucket_name         = var.bucket_name
+  enable_versioning   = var.enable_versioning
+  logging_bucket_name = var.logging_bucket_name
 }
 
 module "s3_backup" {
   source = "./modules/s3"
 
-  bucket_name       = "${var.bucket_name}-backup"
-  enable_versioning = true
+  bucket_name         = "${var.bucket_name}-backup"
+  enable_versioning   = true
+  logging_bucket_name = var.logging_bucket_name
 }
