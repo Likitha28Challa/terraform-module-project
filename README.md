@@ -87,6 +87,31 @@ committed to this repository.
 
 HTTP access is intended for this training demonstration.
 The second S3 bucket does not configure replication.
+## Security Hardening
+
+SonarCloud identified three security findings in the
+original Terraform project.
+
+The following improvements were implemented in the code:
+
+- Disabled public IP assignment for EC2.
+- Moved EC2 to a private subnet.
+- Restricted inbound HTTP traffic to the VPC CIDR.
+- Added a NAT Gateway for outbound connectivity.
+- Configured S3 server access logging.
+- Enforced HTTPS-only access to S3 buckets.
+
+These changes are maintained separately from the
+original hands-on implementation.
+
+The hardened design requires an existing S3 log delivery
+bucket in the same AWS account and region, with the
+appropriate log delivery permissions.
+
+The website is now internal-only. NAT Gateway charges
+apply if this configuration is deployed.
+
+The hardened configuration has not been deployed or tested.
 
 ## Author
 
