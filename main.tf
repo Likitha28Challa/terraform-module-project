@@ -13,8 +13,9 @@ module "ec2" {
 
   project_name  = var.project_name
   vpc_id        = module.vpc.vpc_id
-  subnet_id     = module.vpc.public_subnet_id
+  subnet_id     = module.vpc.private_subnet_id
   instance_type = var.instance_type
+  vpc_cidr      = var.vpc_cidr
 
   depends_on = [module.vpc]
 }
