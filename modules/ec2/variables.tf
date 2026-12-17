@@ -18,3 +18,7 @@ variable "instance_type" {
   type        = string
   default     = "t3.micro"
 }
+variable "vpc_cidr" {
+  description = "Allowed VPC CIDR for internal HTTP access"
+  type        = string
+}
