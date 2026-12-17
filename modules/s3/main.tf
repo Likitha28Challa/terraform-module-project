@@ -60,3 +60,8 @@ resource "aws_s3_bucket_policy" "https_only" {
     ]
   })
 }
+resource "aws_s3_bucket_logging" "logging" {
+  bucket        = aws_s3_bucket.main.id
+  target_bucket = var.logging_bucket_name
+  target_prefix = "${var.bucket_name}/"
+}
