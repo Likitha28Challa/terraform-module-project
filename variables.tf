@@ -44,3 +44,7 @@ variable "enable_versioning" {
   type        = bool
   default     = true
 }
+variable "logging_bucket_name" {
+  description = "Central S3 access logging bucket"
+  type        = string
+}
