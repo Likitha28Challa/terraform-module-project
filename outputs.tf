@@ -30,8 +30,8 @@ output "security_group_id" {
   value = module.ec2.security_group_id
 }
 
-output "website_url" {
-  value = "http://${module.ec2.public_ip}"
+output "private_website_url" {
+  value = "http://${module.ec2.private_ip}"
 }
 
 output "s3_bucket_name" {
