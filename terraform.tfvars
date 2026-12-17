@@ -7,3 +7,4 @@ availability_zone  = "us-east-2a"
 instance_type      = "t3.micro"
 bucket_name        = "likitha-terraform-project-20261216"
 enable_versioning  = true
+logging_bucket_name = "your-existing-s3-access-logs-bucket"
